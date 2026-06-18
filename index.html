@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Divya Mala</title>
+  <meta name="description" content="Privacy Policy for the Divya Mala app — a mala bead counter and personal practice companion." />
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --text: #1F1A12;
+      --text-muted: #7A7468;
+      --border: #E4DFD7;
+      --primary: #D17A3A;
+      --primary-soft: rgba(209, 122, 58, 0.10);
+      --strong: #D4A95E;
+      --shadow: 0 1px 3px rgba(31, 26, 18, 0.06), 0 4px 16px rgba(31, 26, 18, 0.04);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px 96px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow);
+      font-size: 14px;
+    }
+
+    .meta-card .row {
+      display: flex;
+      gap: 8px;
+      padding: 3px 0;
+    }
+
+    .meta-card .label {
+      color: var(--text-muted);
+      min-width: 110px;
+      font-weight: 600;
+    }
+
+    .content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 8px 32px 32px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin: 36px 0 12px;
+      padding-top: 12px;
+    }
+
+    h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 26px 0 8px;
+      color: var(--text);
+    }
+
+    p { margin: 12px 0; }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      border-bottom: 1px solid var(--primary-soft);
+    }
+    a:hover { border-bottom-color: var(--primary); }
+
+    ul {
+      margin: 12px 0;
+      padding-left: 22px;
+    }
+    li { margin: 7px 0; }
+
+    strong { font-weight: 600; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.86em;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+    tbody tr:nth-child(even) { background: var(--bg); }
+
+    .note {
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 28px;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 24px 14px 64px; }
+      h1 { font-size: 25px; }
+      .content { padding: 4px 18px 24px; }
+      table, th, td { font-size: 13px; }
+      .meta-card .label { min-width: 92px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <div class="meta-card">
+        <div class="row"><span class="label">App</span><span>Divya Mala</span></div>
+        <div class="row"><span class="label">Publisher</span><span>Divya Mala</span></div>
+        <div class="row"><span class="label">Contact</span><span>Via the developer contact details on our Google Play Store listing</span></div>
+        <div class="row"><span class="label">Effective date</span><span>28 May 2026</span></div>
+        <div class="row"><span class="label">Last updated</span><span>18 June 2026</span></div>
+      </div>
+    </header>
+
+    <div class="content">
+      <h2>Summary</h2>
+      <p>Divya Mala is a mala bead counter and personal practice companion. We have designed the app to keep your practice data on your device and to use the minimum amount of third-party services needed to keep the app stable and improve it over time:</p>
+      <ul>
+        <li><strong>Your practice data stays on your device.</strong> Your mantras, counts, history, reminders, and language/theme preferences are stored locally using on-device storage (MMKV). They are not synced to any server.</li>
+        <li><strong>We use Google Firebase for crash reporting, basic usage analytics, and remote feature configuration.</strong> Firebase processes a limited set of technical data on Google's servers, described in detail below. It does <strong>not</strong> receive your mantras, counts, history, or any content you create in the app.</li>
+        <li><strong>We do not sell your data, run advertising, or use any third-party advertising or tracking SDKs.</strong></li>
+        <li><strong>We do not require an account.</strong> You can use the app fully without signing in.</li>
+      </ul>
+
+      <hr />
+
+      <h2>1. Information Stored Only on Your Device</h2>
+      <p>The following information is created and stored <strong>only on your device</strong>, and is never transmitted to us or to any third party:</p>
+      <table>
+        <thead>
+          <tr><th>Data</th><th>Stored where</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Mantras you add and their names</td><td>On-device (MMKV)</td><td>To let you switch between practices</td></tr>
+          <tr><td>Daily and lifetime tap / round counts</td><td>On-device (MMKV)</td><td>To track your practice history</td></tr>
+          <tr><td>Practice history (up to last 365 days)</td><td>On-device (MMKV)</td><td>To display the Records screen</td></tr>
+          <tr><td>Language, theme, vibration &amp; sound preferences</td><td>On-device (MMKV)</td><td>To remember your settings between sessions</td></tr>
+          <tr><td>Daily reminder time and toggle state</td><td>On-device (MMKV)</td><td>To schedule the local reminder</td></tr>
+        </tbody>
+      </table>
+      <p>You can delete all of this at any time from <strong>Settings → Clear all data</strong>. Uninstalling the app also removes it.</p>
+
+      <hr />
+
+      <h2>2. Information Processed by Google Firebase</h2>
+      <p>Divya Mala integrates the following Google Firebase services. Each one is processed by Google as a service provider on our behalf, under Google's privacy and security commitments.</p>
+
+      <h3>2.1 Firebase Crashlytics — crash reporting</h3>
+      <p>When the app crashes or hits an unhandled error, Crashlytics sends a crash report to Google so we can diagnose and fix the issue. A typical report contains:</p>
+      <ul>
+        <li>The stack trace and error message</li>
+        <li>App version, build, and bundle identifier</li>
+        <li>Device model, OS version, available RAM/disk, orientation, and locale</li>
+        <li>A randomly generated <strong>Crashlytics Installation UUID</strong> (resets if you reinstall)</li>
+        <li>The truncated <strong>IP address</strong> from which the report is received (used for delivery, not stored long-term by us)</li>
+      </ul>
+      <p>Crash reports <strong>do not</strong> include your mantras, counts, history, or any text you enter in the app.</p>
+
+      <h3>2.2 Firebase Analytics — basic usage analytics</h3>
+      <p>Analytics records aggregate, non-identifying signals so we can understand how the app is used (for example, which screens people open, whether the daily reminder is enabled, app version distribution). The data collected includes:</p>
+      <ul>
+        <li>Screen views (the name of the screen you navigated to)</li>
+        <li>A small number of custom events that describe in-app actions (not the content of those actions)</li>
+        <li>App version, OS version, device model, country/region (derived from IP), language, and a Firebase-generated <strong>App Instance ID</strong></li>
+        <li>Approximate location at the country/region level only, derived from the IP address</li>
+        <li>The <strong>Google Play install referrer</strong> (which Play source or campaign an install came from), used only for aggregate install measurement</li>
+      </ul>
+      <p>We have <strong>not</strong> enabled Google's Advertising ID (<code>AD_ID</code>) collection, and Analytics is not used for advertising, profiling, or audience-targeting. Recent versions of the Firebase Analytics SDK include Android "Ad Services" attribution permissions (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_AD_ID</code>) by default; these support Google's privacy-preserving aggregate measurement and are <strong>not</strong> used by us to show you ads or to build an advertising profile.</p>
+
+      <h3>2.3 Firebase Remote Config — server-controlled settings</h3>
+      <p>The app fetches a small configuration payload from Firebase on launch so we can adjust non-sensitive settings (for example, default behavior or a future welcome message) without shipping an update. The request sends the App Instance ID, app version, OS, and language. It does not send any of your practice data.</p>
+
+      <h3>2.4 Where this data is processed</h3>
+      <p>Google operates Firebase from data centers worldwide, including the United States and the European Union. Submitting data to Firebase therefore involves an international transfer for users outside Google's local regions. Google provides Standard Contractual Clauses and other safeguards required by GDPR. For details, see Google's Firebase privacy documentation: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+
+      <hr />
+
+      <h2>3. Information We Do <strong>Not</strong> Collect</h2>
+      <p>We do <strong>not</strong> collect, process, or receive:</p>
+      <ul>
+        <li>Your name, email address, phone number, or other contact details</li>
+        <li>Your precise location (GPS)</li>
+        <li>Your contacts, photos, camera, microphone, files, calendar, or SMS</li>
+        <li>The Android Advertising ID (we have not enabled it)</li>
+        <li>The text of your mantras, your counts, or your practice history</li>
+        <li>Any identifier that on its own personally identifies you to us</li>
+      </ul>
+
+      <hr />
+
+      <h2>4. Permissions Used by the App</h2>
+      <p>Divya Mala requests only the minimum Android permissions needed:</p>
+      <ul>
+        <li><strong><code>INTERNET</code></strong> and <strong><code>ACCESS_NETWORK_STATE</code></strong> — Used by Firebase services described in Section 2 to send data and check connectivity, and reserved by React Native.</li>
+        <li><strong><code>VIBRATE</code></strong> — Provides haptic feedback when you tap a bead, if vibration is enabled.</li>
+        <li><strong><code>POST_NOTIFICATIONS</code></strong> (Android 13+) — Displays the <strong>local</strong> daily practice reminder you schedule. The reminder is generated entirely on your device; no push-notification service is used.</li>
+        <li><strong><code>SCHEDULE_EXACT_ALARM</code></strong>, <strong><code>RECEIVE_BOOT_COMPLETED</code></strong>, <strong><code>WAKE_LOCK</code></strong>, and <strong><code>FOREGROUND_SERVICE</code></strong> — Added by the on-device notification library so your daily reminder fires at the exact time you set and is automatically re-scheduled after your device restarts. These are used solely for the local reminder; nothing is sent off your device.</li>
+      </ul>
+      <p>We have <strong>explicitly removed</strong> the Advertising ID (<code>AD_ID</code>) permission that Firebase Analytics would otherwise add, because the app does not use advertising or ad-based tracking. The Firebase Analytics SDK also contributes system-level measurement permissions — <code>ACCESS_ADSERVICES_ATTRIBUTION</code> and <code>ACCESS_ADSERVICES_AD_ID</code> (Android Ad Services attribution APIs) and a binding to the Google Play install-referrer service. These support only Google's aggregate, privacy-preserving install and usage measurement described in Section 2.2; they do not deliver ads to you or identify you to us.</p>
+
+      <hr />
+
+      <h2>5. Third-Party Libraries</h2>
+      <p>The app is built on open-source libraries. The ones that transmit data off the device are listed in Section 2 (Firebase). The following operate <strong>locally</strong> and do not transmit your data:</p>
+      <ul>
+        <li><strong>Notifee</strong> — Schedules and displays local notifications on your device only.</li>
+        <li><strong>MMKV</strong> — Fast local key-value storage on your device.</li>
+        <li><strong>React Native Localize</strong> — Reads your device's preferred language to pick a default app language.</li>
+        <li><strong>React Native Device Info</strong> — Used solely to display the installed app version on the Settings screen.</li>
+      </ul>
+
+      <hr />
+
+      <h2>6. Notifications</h2>
+      <p>If you enable the daily reminder, Divya Mala will schedule a <strong>local</strong> notification on your device. It is not a push notification — nothing is sent to or from our servers (we have none of our own). You can turn it off at any time from <strong>Settings → Daily reminder</strong>, or from your device's system settings.</p>
+
+      <hr />
+
+      <h2>7. Children's Privacy</h2>
+      <p>Divya Mala is suitable for users of any age. We do not knowingly target the app at children under 13. Because we do not collect names, contact details, or other directly identifying data, we do not knowingly profile or identify children. If you are a parent or guardian and have questions, contact us through our Google Play Store listing.</p>
+
+      <hr />
+
+      <h2>8. Data Security</h2>
+      <p>Practice data is stored locally on your device and protected by the security features of your device's operating system (Android). Data sent to Firebase is transmitted over HTTPS and protected by Google's security commitments for Firebase. We do not operate our own servers and do not export Firebase data to any third party.</p>
+
+      <hr />
+
+      <h2>9. Your Rights</h2>
+      <p>Where applicable, residents of jurisdictions such as the EU/EEA (GDPR), the United Kingdom (UK GDPR), California (CCPA/CPRA), and India (DPDP Act, 2023) have rights regarding their personal data. For the limited data Firebase processes on our behalf:</p>
+      <ul>
+        <li><strong>Access / portability:</strong> Contact us through our Google Play Store listing and we will request the available Firebase records associated with your App Instance ID or Crashlytics UUID where you can provide them.</li>
+        <li><strong>Deletion:</strong> Uninstalling the app stops further data collection. To request deletion of historical Firebase records tied to identifiers you can supply, contact us through our Google Play Store listing and we will forward the request to Google as required.</li>
+        <li><strong>Opt-out:</strong> You can disable diagnostic data collection at the OS level by turning off "Usage and diagnostics" in your device's Google settings, which limits what Crashlytics and Analytics can send.</li>
+      </ul>
+      <p>For the data stored locally on your device, you are fully in control: use <strong>Settings → Clear all data</strong> or uninstall the app to remove it immediately.</p>
+
+      <hr />
+
+      <h2>10. International Users</h2>
+      <p>Divya Mala is offered worldwide through the Google Play Store. As described in Section 2.4, Firebase services involve processing on Google's servers, which may be located outside your country. Google relies on Standard Contractual Clauses and equivalent safeguards for international transfers.</p>
+
+      <hr />
+
+      <h2>11. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. If we ever change the categories of data we (or our processors) collect — for example, by adding accounts, cloud sync/backup, advertising SDKs, or new analytics events — we will update this policy and revise the <strong>Last updated</strong> date above <strong>before</strong> such changes take effect. Material changes will be highlighted in-app or in the Play Store listing.</p>
+      <p>This document is the version in effect as of the <strong>Effective date</strong> above.</p>
+
+      <hr />
+
+      <h2>12. Contact</h2>
+      <p>If you have any questions or requests regarding this Privacy Policy or your privacy while using Divya Mala, you can reach us through the developer contact details published on our <strong>Google Play Store listing</strong>.</p>
+
+      <p class="note">Divya Mala is an independently developed app. It is not affiliated with or endorsed by any religious organization.</p>
+    </div>
+
+    <footer>
+      Divya Mala · Privacy Policy
+    </footer>
+  </div>
+</body>
+</html>
